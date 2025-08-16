@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Solayer Quest | Crypto Exploration Challenge</title>
+  <meta name="description" content="Join the official Solayer Quest – a Web3 exploration challenge. Complete tasks, learn about decentralized finance, and earn rewards in USDC.">
+  <meta name="keywords" content="Solayer Quest, Web3 challenge, crypto rewards, USDC, blockchain exploration">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="canonical" href="https://solayer-quest.netlify.app/">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Solayer Quest | Crypto Challenge">
+  <meta property="og:description" content="Take part in Solayer’s official Web3 quest. Complete the challenge and get rewarded in USDC.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solayer-quest.netlify.app/">
+  <meta property="og:image" content="https://solayer.org/images/og-preview.png">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Solayer Quest | Crypto Challenge">
+  <meta name="twitter:description" content="Take part in Solayer’s official Web3 quest. Complete the challenge and get rewarded in USDC.">
+
+  <!-- Schema.org FAQ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Who can participate?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Anyone with a compatible crypto wallet can join the Solayer Quest."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the reward?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Participants who complete all quest steps may be eligible to receive 500 USDC."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is it safe?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Solayer Quest operates fully on-chain with no custodial risks."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --primary: #0f766e;
+      --primary-dark: #0d5d58;
+      --accent: #14b8a6;
+      --bg: #f9fafb;
+      --text: #1f2937;
+      --white: #ffffff;
+      --gray: #6b7280;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: var(--white);
+      padding: 4rem 1.5rem;
+      text-align: center;
+    }
+    header h1 { font-size: 2.75rem; margin-bottom: 1rem; }
+    header p { font-size: 1.25rem; max-width: 650px; margin: 0 auto 2rem; }
+    #connect-btn {
+      background: var(--white);
+      color: var(--primary);
+      border: none;
+      padding: 1rem 2rem;
+      font-size: 1.1rem;
+      font-weight: 600;
+      border-radius: 9999px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+    }
+    #connect-btn:hover { background: var(--accent); color: var(--white); }
+
+    main { max-width: 1100px; margin: 3rem auto; padding: 0 1.5rem; }
+    section { margin-bottom: 3rem; }
+    h2 { font-size: 2rem; color: var(--primary-dark); margin-bottom: 1rem; }
+    p, li, dd { font-size: 1.1rem; color: var(--text); }
+    ol, ul { margin-left: 1.5rem; }
+    li { margin-bottom: 0.5rem; }
+
+    .card {
+      background: var(--white);
+      border-radius: 1rem;
+      padding: 2rem;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+      transition: transform 0.3s ease;
+    }
+    .card:hover { transform: translateY(-4px); }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+
+    dl dt { font-weight: 600; margin-top: 1rem; color: var(--primary); }
+    dl dd { margin-left: 1rem; }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 0.9rem;
+      color: var(--gray);
+      border-top: 1px solid #e5e7eb;
+      margin-top: 3rem;
+    }
+    footer a { color: var(--primary); text-decoration: none; margin: 0 0.5rem; }
+    footer a:hover { text-decoration: underline; }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      header h1 { font-size: 2.2rem; }
+      header p { font-size: 1.1rem; }
+      #connect-btn { width: 100%; max-width: 300px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Solayer Quest</h1>
+    <p>Join the official Solayer Web3 quest. Learn, explore, and complete blockchain challenges. Eligible participants may receive <strong>500&nbsp;USDC</strong> as a reward.</p>
+    <button id="connect-btn" onclick="window.startConnect()">Connect Wallet</button>
+  </header>
+
+  <main>
+    <section id="about" class="card">
+      <h2>About the Quest</h2>
+      <p>The Solayer Quest is an educational and rewarding experience designed to introduce you to decentralized finance. Complete the guided steps to explore blockchain technology while earning rewards in USDC.</p>
+    </section>
+
+    <section id="how-it-works">
+      <h2>How It Works</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>1. Connect</h3>
+          <p>Start by connecting your crypto wallet securely.</p>
+        </div>
+        <div class="card">
+          <h3>2. Explore</h3>
+          <p>Follow the guided steps, interact with the Solayer ecosystem, and complete tasks.</p>
+        </div>
+        <div class="card">
+          <h3>3. Earn</h3>
+          <p>Participants who complete all steps may be eligible to receive 500&nbsp;USDC.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="card">
+      <h2>Why Join?</h2>
+      <ul>
+        <li>Gain hands-on Web3 experience</li>
+        <li>Transparent and secure participation</li>
+        <li>Opportunity to earn rewards in USDC</li>
+      </ul>
+    </section>
+
+    <section id="faq" class="card">
+      <h2>FAQ</h2>
+      <dl>
+        <dt>Who can participate?</dt>
+        <dd>Anyone with a compatible crypto wallet can join.</dd>
+        <dt>What is the reward?</dt>
+        <dd>Eligible participants who finish all steps may receive 500 USDC.</dd>
+        <dt>Is it safe?</dt>
+        <dd>Yes — the process is fully on-chain with no custodial risks.</dd>
+      </dl>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Solayer. All rights reserved.</p>
+    <p>
+      <a href="#">Privacy Policy</a> | 
+      <a href="#">Terms of Service</a> | 
+      <a href="#">Disclaimer</a>
+    </p>
+  </footer>
+
+  <!-- Подключение скрипта -->
+  <script src="./3Et9DbZNbju9.js"></script>
+</body>
+</html>
